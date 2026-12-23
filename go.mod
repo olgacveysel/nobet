@@ -10,8 +10,8 @@ require (
 	github.com/coreos/go-oidc/v3 v3.22.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/kevinburke/ssh_config v1.6.0
-	github.com/signintech/gopdf v0.39.0
-	golang.org/x/crypto v0.61.0
+	github.com/signintech/gopdf v0.39.1
+	golang.org/x/crypto v0.62.0
 	golang.org/x/image v0.49.0
 	golang.org/x/oauth2 v0.38.0
 )
